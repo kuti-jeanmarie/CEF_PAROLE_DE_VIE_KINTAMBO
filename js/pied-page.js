@@ -11,7 +11,7 @@ document.querySelector(".pied-page").innerHTML = `
       </div>
       <div>
         <h2>Nous trouver</h2>
-        <address> Av Kivu N°18 <br><span data-info="adresse">Q/Salongo <br> C/Ngaliema <br> Référence: Croisement OUA-COMORICO </span></address>
+        <address> Av Kivu N°18 <br><span data-info="adresse">Q/Salongo <br> C/Kintambo <br> Référence: Croisement OUA-COMORICO </span></address>
       </div>
       <div>
         <h2>En pratique</h2>
