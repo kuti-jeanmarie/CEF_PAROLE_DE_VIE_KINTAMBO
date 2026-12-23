@@ -4,10 +4,10 @@ document.querySelector(".pied-page").innerHTML = `
     <div class="pied-grille">
       <div class="pied-identite">
         <a class="marque" href="./Accueil.html" aria-label="Parole de Vie, accueil">
-          <img src="./image/logo-eglise.svg" width="46" height="46" alt="Emblème de Parole de Vie">
+          <img src="./image/logo-pdv.svg" width="46" height="46" alt="Emblème de La Parole de Vie">
           <span><strong>Parole de Vie</strong><small>LA BORNE · KINTAMBO</small></span>
         </a>
-        <p>Centre Évangélique Francophone Parole de Vie / Kintambo</p>
+        <p>Centre Évangélique Francophone La Parole de Vie / Kintambo</p>
       </div>
       <div>
         <h2>Nous trouver</h2>
