@@ -5,7 +5,7 @@ entete.innerHTML = `
   <a class="evitement" href="#contenu">Aller au contenu</a>
   <div class="cadre barre">
     <a class="marque" href="./Accueil.html" aria-label="Parole de Vie, accueil">
-      <img src="./image/logo-eglise.svg" width="48" height="48" alt="Emblème de Parole de Vie">
+      <img src="./image/logo-pdv.svg" width="48" height="48" alt="Emblème de Parole de Vie">
       <span><strong>Parole de Vie</strong><small>LA BORNE · KINTAMBO</small></span>
     </a>
     <button class="menu-mobile" type="button" aria-expanded="false" aria-controls="menu" hidden>
