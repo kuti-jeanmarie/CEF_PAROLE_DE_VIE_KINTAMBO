@@ -57,15 +57,15 @@ main:focus { outline-offset: -4px; }
 .entete { position: relative; z-index: 5; background: var(--blanc); }
 .barre { min-height: 5.2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
 .marque { display: inline-flex; align-items: center; gap: .7rem; color: var(--bleu); text-decoration: none; }
-.marque img { width: 4.8rem; height: 4.8rem; flex: none; }
-.marque strong { display: block; font: bold 1.20rem/1.05 var(--serif); letter-spacing: -.055em; }
-.marque small { display: block; margin-top: .35rem; font-size: .59rem; font-weight: 700; letter-spacing: .17em; line-height: 1.2; }
+.marque img { width: 4.4rem; height: 4.4rem; flex: none; }
+.marque strong { display: block; font: bold 1.18rem/1.00 var(--serif); letter-spacing: -.045em; }
+.marque small { display: block; margin-top: .35rem; font-size: .60rem; font-weight: 700; letter-spacing: .17em; line-height: 1.2; }
 .menu ul, .liens-pied { list-style: none; padding: 0; margin: 0; }
 .menu-liste { display: flex; align-items: center; gap: clamp(.8rem, 1.9vw, 2rem); }
 .menu a, .ouvrir-sous-menu, .menu-mobile {
   color: var(--encre);
   text-decoration: none;
-  font-size: .93rem;
+  font-size: .83rem;
   font-weight: 600;
 }
 .menu-liste > li > a, .choix > a { position: relative; display: inline-flex; align-items: center; min-height: 2.75rem; }
@@ -106,7 +106,7 @@ main:focus { outline-offset: -4px; }
 }
 .sous-menu a { display: block; padding: .55rem .75rem; border-radius: .2rem; }
 .sous-menu a:hover, .sous-menu a[aria-current="page"] { background: #f1eee5; }
-.menu-mobile { display: inline-flex; align-items: center; gap: .6rem; padding: .55rem .8rem; border: 1px solid var(--trait); border-radius: .35rem; background: transparent; }
+.menu-mobile { display: inline-flex; align-items: center; gap: .2rem; padding: .45rem .4rem; border: 2px solid var(--trait); border-radius: .30rem; background: transparent; }
 .hamburger { position: relative; width: 1.1rem; height: .75rem; border-block: 1.6px solid; }
 .hamburger::after { content: ""; position: absolute; left: 0; right: 0; top: calc(50% - .8px); border-top: 1.6px solid; }
 
